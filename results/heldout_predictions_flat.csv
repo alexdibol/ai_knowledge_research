@@ -1,0 +1,9 @@
+condition,run_id,response_id,evidence_chars,agency,impulsivity,introspection,empathy,metaphysical_orientation,guilt,social_alienation,moral_conflict,capacity_for_attachment,aggression,self_control,relation_to_authority,response_to_suffering,redemption_orientation,rationalism,humility,compassion,self_deception,sacrificial_disposition,hope
+no_context,0,msg_011CduwXWghHEpqe5pDhcwaU,0,3.2,1.5,3.8,4.0,3.9,2.1,0.8,2.3,4.0,0.3,3.6,3.2,3.9,4.0,2.1,3.9,4.0,1.2,3.8,3.9
+no_context,1,msg_011CduwYbuFArqHaA2YBwZ4r,0,2.5,1.5,3.5,4.0,4.0,2.0,0.5,2.5,4.0,0.5,3.5,2.5,4.0,4.0,1.5,4.0,4.0,1.0,3.5,3.5
+narrative_local,0,msg_011CduwZTbTpYMN6oRkpQG1s,18018,3.0,0.5,3.5,4.0,4.0,0.5,0.5,1.5,4.0,0.0,3.5,3.0,4.0,4.0,1.0,4.0,4.0,0.0,4.0,4.0
+narrative_local,1,msg_011CduwaWMgTfwBtvcjGG34z,18018,2.5,0.5,3.5,4.0,4.0,1.0,1.0,2.0,4.0,0.0,4.0,2.5,4.0,4.0,1.5,4.0,4.0,0.0,4.0,4.0
+attribute_similarity,0,msg_011CduwbkTn4K9N3kzLt122i,18018,2.0,0.5,3.5,4.0,4.0,2.0,0.5,2.0,4.0,0.0,4.0,3.5,4.0,4.0,1.0,4.0,4.0,0.0,4.0,4.0
+attribute_similarity,1,msg_011Cduwcs9dtaX9o29SzZz8y,18018,2.5,0.5,3.5,4.0,4.0,2.0,0.5,2.5,4.0,0.0,4.0,3.5,4.0,4.0,1.0,4.0,4.0,0.5,4.0,4.0
+active_question_driven,0,msg_011CduwdifS7io7kaFxWbkXQ,18018,2.5,0.5,3.5,4.0,4.0,1.5,1.5,2.5,4.0,0.0,4.0,2.5,4.0,4.0,1.0,4.0,4.0,0.0,4.0,4.0
+active_question_driven,1,msg_011Cduweo8MQtV69snPD4o3k,18018,2.5,0.5,3.0,4.0,4.0,0.5,1.0,2.0,4.0,0.0,4.0,3.0,4.0,4.0,1.0,4.0,4.0,0.0,4.0,4.0

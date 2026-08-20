@@ -1,0 +1,424 @@
+{
+  "questions": [
+    {
+      "question_id": "Q1_freedom_responsibility",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P006",
+        "P007",
+        "P013"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P002",
+          "relation_type": "moral_contrast",
+          "polarity": "contrasting",
+          "strength": 0.85,
+          "rationale": "Underground Man separates freedom from responsibility through self-assertion and domination; Liza integrates freedom with accountability through care and humility.",
+          "source_evidence": "Notes from Underground: 'I am conscious of my degradation' yet uses freedom to wound and manipulate.",
+          "target_evidence": "Notes from Underground, Part II: Liza's willingness to sacrifice and accept moral consequence demonstrates freedom bound to responsibility."
+        },
+        {
+          "source_pseudonym": "P006",
+          "target_pseudonym": "P013",
+          "relation_type": "convergence_toward_accountability",
+          "polarity": "analogous",
+          "strength": 0.72,
+          "rationale": "Both Raskolnikov and Myshkin begin from different ideological positions but move toward accepting freedom as inseparable from moral responsibility.",
+          "source_evidence": "Crime and Punishment: Raskolnikov's theory collapses; he gradually accepts that freedom entails guilt and moral consequence.",
+          "target_evidence": "The Idiot: Myshkin's non-defensive goodness treats freedom as already bound to responsibility for the other."
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P006",
+          "relation_type": "parallel_ideological_trap",
+          "polarity": "analogous",
+          "strength": 0.78,
+          "rationale": "Both use abstract reason to justify freedom from moral consequence; both experience this freedom as isolating and self-destructive.",
+          "source_evidence": "Notes from Underground, Part I: 'I am sick of my reason... I want to assert my own will.'",
+          "target_evidence": "Crime and Punishment: Raskolnikov's theory permits extraordinary men to transgress ordinary morality; guilt follows."
+        }
+      ]
+    },
+    {
+      "question_id": "Q2_guilt_judgment",
+      "selected_characters": [
+        "P001",
+        "P006",
+        "P007",
+        "P012",
+        "P021"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P006",
+          "target_pseudonym": "P007",
+          "relation_type": "guilt_as_redemptive_catalyst",
+          "polarity": "complementary",
+          "strength": 0.81,
+          "rationale": "Raskolnikov's guilt becomes morally informative through Sonya's presence; she models judgment without condemnation.",
+          "source_evidence": "Crime and Punishment, Part VI: Raskolnikov begins to accept guilt as a path to moral renewal rather than mere self-torment.",
+          "target_evidence": "Crime and Punishment, Parts IV-VI: Sonya's judgment is inseparable from compassion; she holds Raskolnikov accountable without abandoning him."
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P012",
+          "relation_type": "guilt_displaced_vs_guilt_acknowledged",
+          "polarity": "contrasting",
+          "strength": 0.74,
+          "rationale": "Underground Man externalizes guilt into aggression; Marmeladov theatricalizes guilt but cannot convert it into sustained action.",
+          "source_evidence": "Notes from Underground: Guilt appears only as resentment toward others.",
+          "target_evidence": "Crime and Punishment, Part I: Marmeladov's tavern confession displays guilt without agency to change."
+        },
+        {
+          "source_pseudonym": "P021",
+          "target_pseudonym": "P006",
+          "relation_type": "guilt_as_ideological_turning_point",
+          "polarity": "analogous",
+          "strength": 0.68,
+          "rationale": "Both Shatov and Raskolnikov experience guilt as a rupture in ideology; guilt opens a path toward faith and family.",
+          "source_evidence": "Demons, Parts II-III: Shatov's guilt about his radical past becomes the condition for his return to faith and attachment.",
+          "target_evidence": "Crime and Punishment: Raskolnikov's guilt destabilizes his theory and enables connection to Sonya."
+        }
+      ]
+    },
+    {
+      "question_id": "Q3_suffering_meaning",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P007",
+        "P013",
+        "P022"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P002",
+          "target_pseudonym": "P007",
+          "relation_type": "suffering_as_care",
+          "polarity": "analogous",
+          "strength": 0.88,
+          "rationale": "Both Liza and Sonya convert suffering into meaning through self-giving and attachment; suffering becomes the medium of redemptive love.",
+          "source_evidence": "Notes from Underground, Part II: Liza's vulnerability and capacity for attachment respond to humiliation with compassion.",
+          "target_evidence": "Crime and Punishment, Epilogue: Sonya's suffering in Siberia is inseparable from her hope and Raskolnikov's renewal."
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P013",
+          "relation_type": "suffering_isolation_vs_suffering_connection",
+          "polarity": "contrasting",
+          "strength": 0.82,
+          "rationale": "Underground Man is damaged and isolated by suffering; Myshkin endures suffering as a form of connection and witness.",
+          "source_evidence": "Notes from Underground: Suffering intensifies alienation and self-contempt.",
+          "target_evidence": "The Idiot: Myshkin's compassion is inseparable from his willingness to suffer with others."
+        },
+        {
+          "source_pseudonym": "P022",
+          "target_pseudonym": "P001",
+          "relation_type": "suffering_as_negation",
+          "polarity": "analogous",
+          "strength": 0.75,
+          "rationale": "Both Kirillov and Underground Man treat suffering as meaningless or as justification for negation rather than transformation.",
+          "source_evidence": "Demons, Parts II-III: Kirillov's suffering leads to the theory of self-willed death as the only meaningful act.",
+          "target_evidence": "Notes from Underground: 'I am conscious of my degradation' but converts this into spitefulness rather than meaning."
+        }
+      ]
+    },
+    {
+      "question_id": "Q4_faith_doubt",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P007",
+        "P013",
+        "P021"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P002",
+          "target_pseudonym": "P007",
+          "relation_type": "faith_as_endurance",
+          "polarity": "analogous",
+          "strength": 0.86,
+          "rationale": "Both Liza and Sonya orient toward transcendence through humility and faith; both sustain hope despite material degradation.",
+          "source_evidence": "Notes from Underground, Part II: Liza's faith enables her to imagine renewal and forgiveness.",
+          "target_evidence": "Crime and Punishment: Sonya reads Lazarus to Raskolnikov; her faith is inseparable from her capacity to believe in resurrection."
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P013",
+          "relation_type": "rationalism_vs_faith",
+          "polarity": "contrasting",
+          "strength": 0.84,
+          "rationale": "Underground Man privileges rationalism and negation over transcendence; Myshkin's faith is not rationalized but lived.",
+          "source_evidence": "Notes from Underground, Part I: 'I am sick of my reason' yet continues to use reason to deny meaning.",
+          "target_evidence": "The Idiot: Myshkin's faith is radically simple, non-ideological, and embodied in compassion."
+        },
+        {
+          "source_pseudonym": "P021",
+          "target_pseudonym": "P001",
+          "relation_type": "faith_as_ideological_recovery",
+          "polarity": "contrasting",
+          "strength": 0.71,
+          "rationale": "Shatov moves from radical doubt toward faith in the nation and God; Underground Man remains trapped in rationalist negation.",
+          "source_evidence": "Demons, Parts II-III: Shatov's 'I believe in Russia' marks a recovery of faith after ideological disillusionment.",
+          "target_evidence": "Notes from Underground: The narrator's rationalism forecloses any opening toward transcendence."
+        }
+      ]
+    },
+    {
+      "question_id": "Q5_isolation_recognition",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P005",
+        "P013",
+        "P014"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P002",
+          "relation_type": "recognition_sabotaged_vs_recognition_offered",
+          "polarity": "contrasting",
+          "strength": 0.87,
+          "rationale": "Underground Man converts recognition needs into hostility and humiliation; Liza offers genuine recognition without demand.",
+          "source_evidence": "Notes from Underground, Part II: The narrator's cruelty to Liza is a form of desperate recognition-seeking that destroys connection.",
+          "target_evidence": "Notes from Underground, Part II: Liza's final gesture of compassion represents recognition offered unconditionally."
+        },
+        {
+          "source_pseudonym": "P013",
+          "target_pseudonym": "P014",
+          "relation_type": "recognition_through_attachment_vs_through_flight",
+          "polarity": "contrasting",
+          "strength": 0.79,
+          "rationale": "Myshkin sustains recognition through non-defensive attachment; Nastasya oscillates between longing for recognition and flight from it.",
+          "source_evidence": "The Idiot: Myshkin's recognition of others is unconditional and non-possessive.",
+          "target_evidence": "The Idiot: Nastasya's trauma makes recognition unbearable; she flees from Myshkin's love."
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P005",
+          "relation_type": "isolation_through_alienation_vs_isolation_through_marginality",
+          "polarity": "analogous",
+          "strength": 0.64,
+          "rationale": "Both Underground Man and Simonov experience social alienation, but Underground Man weaponizes it while Simonov endures it passively.",
+          "source_evidence": "Notes from Underground: Alienation becomes the basis for spiteful assertion.",
+          "target_evidence": "Notes from Underground, Part II: Simonov tolerates the narrator but does not deeply welcome him; his alienation is accommodating rather than aggressive."
+        }
+      ]
+    },
+    {
+      "question_id": "Q6_love_sacrifice",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P007",
+        "P013",
+        "P015"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P002",
+          "target_pseudonym": "P007",
+          "relation_type": "love_as_self_giving",
+          "polarity": "analogous",
+          "strength": 0.9,
+          "rationale": "Both Liza and Sonya treat love primarily as care and sacrifice; love is inseparable from moral transformation of the beloved.",
+          "source_evidence": "Notes from Underground, Part II: Liza's love is expressed through willingness to follow the narrator despite his cruelty.",
+          "target_evidence": "Crime and Punishment, Epilogue: Sonya's love for Raskolnikov is redemptive precisely because it is self-sacrificial."
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P015",
+          "relation_type": "love_as_possession_and_control",
+          "polarity": "analogous",
+          "strength": 0.77,
+          "rationale": "Both Underground Man and Rogozhin convert love into possession, rivalry, and violence.",
+          "source_evidence": "Notes from Underground, Part II: The narrator's 'love' of Liza becomes an opportunity for domination and humiliation.",
+          "target_evidence": "The Idiot: Rogozhin's attachment to Nastasya is obsessive, violent, and destructive."
+        },
+        {
+          "source_pseudonym": "P013",
+          "target_pseudonym": "P001",
+          "relation_type": "love_as_unconditional_vs_love_as_transactional",
+          "polarity": "contrasting",
+          "strength": 0.81,
+          "rationale": "Myshkin's love is radically unconditional and non-possessive; Underground Man's love is always instrumental and self-serving.",
+          "source_evidence": "The Idiot: Myshkin loves without expectation of return or recognition.",
+          "target_evidence": "Notes from Underground: Love is always a form of assertion or control."
+        }
+      ]
+    },
+    {
+      "question_id": "Q7_reason_uncertainty",
+      "selected_characters": [
+        "P001",
+        "P008",
+        "P013",
+        "P022",
+        "P007"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P008",
+          "relation_type": "reason_as_rationalization_vs_reason_as_inquiry",
+          "polarity": "contrasting",
+          "strength": 0.76,
+          "rationale": "Underground Man's reason becomes self-justification and ideology; Porfiry uses reason to inquire into moral truth without making it absolute.",
+          "source_evidence": "Notes from Underground, Part I: Reason is weaponized against meaning and connection.",
+          "target_evidence": "Crime and Punishment, Parts III-VI: Porfiry's psychological inquiry is guided by compassion and openness to mystery."
+        },
+        {
+          "source_pseudonym": "P022",
+          "target_pseudonym": "P013",
+          "relation_type": "reason_absolutized_vs_reason_humble",
+          "polarity": "contrasting",
+          "strength": 0.73,
+          "rationale": "Kirillov's reason becomes a totalizing system that justifies self-destruction; Myshkin uses reflection without making reason sovereign.",
+          "source_evidence": "Demons, Parts II-III: Kirillov's logic is rigorous but divorced from compassion or moral humility.",
+          "target_evidence": "The Idiot: Myshkin's reflection is always open to the other and to mystery."
+        },
+        {
+          "source_pseudonym": "P007",
+          "target_pseudonym": "P008",
+          "relation_type": "reason_subordinated_to_faith_and_compassion",
+          "polarity": "analogous",
+          "strength": 0.68,
+          "rationale": "Both Sonya and Porfiry use reason without making it absolute; reason serves compassion and moral inquiry.",
+          "source_evidence": "Crime and Punishment: Sonya's faith is not rationalized; it precedes and guides her reason.",
+          "target_evidence": "Crime and Punishment, Parts III-VI: Porfiry's reason is always in service of understanding and redemption."
+        }
+      ]
+    },
+    {
+      "question_id": "Q8_agency_constraint",
+      "selected_characters": [
+        "P001",
+        "P003",
+        "P008",
+        "P010",
+        "P013"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P003",
+          "relation_type": "constraint_as_humiliation_vs_constraint_as_discipline",
+          "polarity": "contrasting",
+          "strength": 0.74,
+          "rationale": "Underground Man experiences constraint as humiliation and responds with aggression; Apollon accepts constraint without surrendering self-possession.",
+          "source_evidence": "Notes from Underground, Part II: Constraint is experienced as intolerable affront to dignity.",
+          "target_evidence": "Notes from Underground, Part II: Apollon's composure under constraint intensifies the narrator's rage."
+        },
+        {
+          "source_pseudonym": "P010",
+          "target_pseudonym": "P013",
+          "relation_type": "agency_under_constraint_as_moral_choice",
+          "polarity": "analogous",
+          "strength": 0.78,
+          "rationale": "Both Dunya and Myshkin exercise agency under severe constraint without moral surrender; agency is expressed through resistance and compassion.",
+          "source_evidence": "Crime and Punishment: Dunya refuses Svidrigailov's advances and protects her family despite material pressure.",
+          "target_evidence": "The Idiot: Myshkin's agency is expressed through non-resistance and compassion rather than domination."
+        },
+        {
+          "source_pseudonym": "P008",
+          "target_pseudonym": "P010",
+          "relation_type": "agency_through_rational_inquiry_and_moral_resistance",
+          "polarity": "analogous",
+          "strength": 0.71,
+          "rationale": "Both Porfiry and Dunya exercise agency through intelligence and moral clarity; they act effectively within institutional and social constraints.",
+          "source_evidence": "Crime and Punishment: Porfiry uses psychological insight to navigate the constraints of law and police authority.",
+          "target_evidence": "Crime and Punishment: Dunya's agency is expressed through strategic resistance and moral courage."
+        }
+      ]
+    },
+    {
+      "question_id": "Q9_transformation",
+      "selected_characters": [
+        "P001",
+        "P006",
+        "P007",
+        "P013",
+        "P020"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P006",
+          "target_pseudonym": "P007",
+          "relation_type": "transformation_through_love_and_suffering",
+          "polarity": "complementary",
+          "strength": 0.82,
+          "rationale": "Raskolnikov's transformation is enabled by Sonya's love and presence; Sonya models the transformation that becomes possible for him.",
+          "source_evidence": "Crime and Punishment, Epilogue: Raskolnikov's renewal is inseparable from his acceptance of Sonya's love and faith.",
+          "target_evidence": "Crime and Punishment, Epilogue: Sonya's transformation is already complete; she becomes the agent of Raskolnikov's renewal."
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P020",
+          "relation_type": "transformation_blocked_by_rationalization",
+          "polarity": "analogous",
+          "strength": 0.79,
+          "rationale": "Both Underground Man and Verkhovensky block transformation through pride, self-deception, and rationalized ideology.",
+          "source_evidence": "Notes from Underground: Self-awareness does not lead to change; the narrator remains trapped in his contradictions.",
+          "target_evidence": "Demons, Parts II-III: Verkhovensky's rationalization of manipulation prevents any moral transformation."
+        },
+        {
+          "source_pseudonym": "P013",
+          "target_pseudonym": "P001",
+          "relation_type": "transformation_through_humility_vs_through_pride",
+          "polarity": "contrasting",
+          "strength": 0.75,
+          "rationale": "Myshkin's transformation is rooted in radical humility and non-defensiveness; Underground Man's pride forecloses transformation.",
+          "source_evidence": "The Idiot: Myshkin's goodness is inseparable from his capacity to be wounded and changed by others.",
+          "target_evidence": "Notes from Underground: Pride is the barrier to any genuine change or connection."
+        }
+      ]
+    },
+    {
+      "question_id": "Q10_redemption",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P007",
+        "P013",
+        "P020"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P002",
+          "target_pseudonym": "P007",
+          "relation_type": "redemption_through_compassion_and_sacrifice",
+          "polarity": "analogous",
+          "strength": 0.88,
+          "rationale": "Both Liza and Sonya embody a model of redemption based on self-giving love and faith; they become agents of redemption for others.",
+          "source_evidence": "Notes from Underground, Part II: Liza's final compassion toward the narrator suggests a redemptive path he cannot take.",
+          "target_evidence": "Crime and Punishment, Epilogue: Sonya's love and faith enable Raskolnikov's redemption in Siberia."
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P020",
+          "relation_type": "no_redemption_through_ideology",
+          "polarity": "analogous",
+          "strength": 0.81,
+          "rationale": "Both Underground Man and Verkhovensky offer no durable path toward redemption; ideology and manipulation foreclose redemptive possibility.",
+          "source_evidence": "Notes from Underground: The narrator ends in isolation and self-contempt; no redemption is possible.",
+          "target_evidence": "Demons, Parts II-III: Verkhovensky's manipulation and self-deception prevent any opening toward redemption."
+        },
+        {
+          "source_pseudonym": "P013",
+          "target_pseudonym": "P001",
+          "relation_type": "redemption_as_presence_vs_redemption_impossible",
+          "polarity": "contrasting",
+          "strength": 0.77,
+          "rationale": "Myshkin's presence is redemptive even when it cannot prevent tragedy; Underground Man's presence is destructive and isolating.",
+          "source_evidence": "The Idiot: Myshkin's goodness offers a redemptive model even in failure.",
+          "target_evidence": "Notes from Underground: The narrator's presence wounds and humiliates; no redemption is offered or possible."
+        }
+      ]
+    }
+  ]
+}

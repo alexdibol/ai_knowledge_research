@@ -1,0 +1,85 @@
+{
+  "study_id": "QD-LKG-DOST-ALYOSHA-003",
+  "protocol_version": "ACTIVE-QD-CLAUDE-HAIKU45-1.0",
+  "created_utc": "2026-08-10T23:43:12.895157+00:00",
+  "provider": "Anthropic",
+  "model": "claude-haiku-4-5-20251001",
+  "temperature": 0.7,
+  "working_directory": "/gdrive/MyDrive/INSIDE THE MIND OF DOSTOIEVSKY/NOTEBOOKS/RESULTS",
+  "seed": 754,
+  "config": {
+    "study_id": "QD-LKG-DOST-ALYOSHA-003",
+    "protocol_version": "ACTIVE-QD-CLAUDE-HAIKU45-1.0",
+    "provider": "Anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "temperature": 0.7,
+    "n_runs_per_condition": 2,
+    "conditions": [
+      "no_context",
+      "narrative_local",
+      "attribute_similarity",
+      "active_question_driven"
+    ],
+    "similarity_k": 4,
+    "max_active_iterations": 4,
+    "seed_nodes_per_question": 8,
+    "candidate_paths_per_iteration": 10,
+    "semantic_edges_per_iteration": 8,
+    "min_semantic_edge_score": 0.68,
+    "min_path_score": 0.65,
+    "convergence_epsilon": 0.025,
+    "convergence_patience": 2,
+    "retrieval_nodes": 12,
+    "max_evidence_chars": 24000,
+    "matched_packet_chars": 18000,
+    "max_tokens_seed": 1800,
+    "max_tokens_paths": 4200,
+    "max_tokens_prediction": 5000,
+    "api_max_retries": 5,
+    "api_retry_base_seconds": 2.0,
+    "primary_endpoint": "mae",
+    "alpha": 0.05,
+    "bootstrap_reps": 5000,
+    "output_dir": "/gdrive/MyDrive/INSIDE THE MIND OF DOSTOIEVSKY/NOTEBOOKS/RESULTS"
+  },
+  "input_files": {
+    "characters.csv": {
+      "path": "/gdrive/MyDrive/INSIDE THE MIND OF DOSTOIEVSKY/NOTEBOOKS/RESULTS/characters.csv",
+      "sha256": "4cefb9cb6e179bf82b02145ade099f59afac280eb8ac4f5bf836b7e97211cbf0"
+    },
+    "interactions.csv": {
+      "path": "/gdrive/MyDrive/INSIDE THE MIND OF DOSTOIEVSKY/NOTEBOOKS/RESULTS/interactions.csv",
+      "sha256": "108b22f8ed08cc51ac6d9eed38b7eb444a0589ee22093b7753ea32c972af5413"
+    },
+    "question_responses.csv": {
+      "path": "/gdrive/MyDrive/INSIDE THE MIND OF DOSTOIEVSKY/NOTEBOOKS/RESULTS/question_responses.csv",
+      "sha256": "96b562f7a7ce11207ca8295379d08fd97ab30dc02ae3904914a81e6668a1b129"
+    }
+  },
+  "corpus_counts": {
+    "characters": 31,
+    "interactions": 47,
+    "question_responses": 310
+  },
+  "graph_counts": {
+    "narrative_edges": 42,
+    "attribute_edges": 124,
+    "base_edges": 166,
+    "semantic_edges": 59,
+    "combined_edges": 225
+  },
+  "active_questions": [
+    "Q1_freedom_responsibility",
+    "Q2_guilt_judgment",
+    "Q3_suffering_meaning",
+    "Q4_faith_doubt",
+    "Q5_isolation_recognition",
+    "Q6_love_sacrifice",
+    "Q7_reason_uncertainty",
+    "Q8_agency_constraint",
+    "Q9_transformation",
+    "Q10_redemption"
+  ],
+  "active_iterations": 59,
+  "anthropic_api_calls_recorded": 34
+}

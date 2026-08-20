@@ -1,0 +1,25 @@
+Dostoevsky pre-target working corpus for QD-LKG-DOST-ALYOSHA-001
+
+Files:
+- characters.csv
+- interactions.csv
+- question_responses.csv
+
+Scope:
+31 analytically substantial characters from five pre-Brothers Karamazov works:
+Notes from Underground (1864), Crime and Punishment (1866), The Idiot (1869),
+Demons (1872), and The Adolescent (1875).
+
+Coding:
+- 20 character features use the notebook's frozen 0-4 ordinal scale.
+- 10 question-response rows are included for every character (310 rows).
+- valence is bounded to [-1,1].
+- interactions are within-work only and weighted 1-4.
+
+SCIENTIFIC STATUS:
+This dataset was generated as a model-coded working corpus. It is NOT independently
+human-coded. Before a definitive/publication-grade experiment, primary-text locators,
+feature ratings, question-response coding, and interaction weights should be independently
+coded or verified by human raters, with reliability reported before adjudication.
+
+The held-out target (Alyosha Karamazov) is intentionally absent.

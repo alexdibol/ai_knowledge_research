@@ -1,0 +1,434 @@
+{
+  "questions": [
+    {
+      "question_id": "Q1_freedom_responsibility",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P006",
+        "P013",
+        "P019",
+        "P020"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P002",
+          "relation_type": "moral_polarity_inversion",
+          "polarity": "contrasting",
+          "strength": 0.85,
+          "rationale": "Underground Man separates freedom from responsibility through self-assertion and domination; Liza integrates freedom with accountability and care. Pass 2 refinement: their dyadic interaction shows how freedom can be weaponized vs. humanized.",
+          "source_evidence": "P001: 'separates freedom from responsibility or turns it into self-assertion'; Part II domination of Liza",
+          "target_evidence": "P002: 'uses freedom ambivalently, with responsibility only partly integrated' yet moves toward genuine attachment; Liza episodes show emerging moral agency"
+        },
+        {
+          "source_pseudonym": "P006",
+          "target_pseudonym": "P013",
+          "relation_type": "redemptive_trajectory_divergence",
+          "polarity": "complementary",
+          "strength": 0.8,
+          "rationale": "Both face freedom vs. responsibility, but Raskolnikov's path is blocked by rationalization while Myshkin embodies freedom without egoistic assertion. Pass 2: their contrasting outcomes clarify the conditions for moral reintegration.",
+          "source_evidence": "P006: 'uses freedom ambivalently'; guilty but unable to sustain responsibility until confession",
+          "target_evidence": "P013: 'accepts freedom as accountable action'; his humility and non-assertion model genuine integration"
+        },
+        {
+          "source_pseudonym": "P019",
+          "target_pseudonym": "P020",
+          "relation_type": "freedom_as_moral_vacancy",
+          "polarity": "analogous",
+          "strength": 0.82,
+          "rationale": "Both possess extreme freedom but use it to evade responsibility. Stavrogin's freedom is charismatic but hollow; Verkhovensky's is instrumental. Pass 2: their parallel emptiness reveals freedom without moral grounding as self-annihilation.",
+          "source_evidence": "P019: 'extreme freedom becomes moral vacancy'; guilt without sustained responsibility",
+          "target_evidence": "P020: 'uses freedom ambivalently'; no guilt, no moral conflict, pure manipulation"
+        }
+      ]
+    },
+    {
+      "question_id": "Q2_guilt_judgment",
+      "selected_characters": [
+        "P001",
+        "P006",
+        "P007",
+        "P012",
+        "P019",
+        "P021"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P006",
+          "target_pseudonym": "P007",
+          "relation_type": "guilt_as_gateway_to_transformation",
+          "polarity": "developmental",
+          "strength": 0.88,
+          "rationale": "Raskolnikov's guilt is ambivalent and blocked; Sonya's guilt is transformed into moral agency. Pass 2: their relationship shows how guilt can either paralyze or enable redemption depending on whether it is met with compassion.",
+          "source_evidence": "P006: 'allows guilt or judgment to become morally informative' but remains trapped in self-deception",
+          "target_evidence": "P007: 'allows guilt or judgment to become morally informative' and sustains moral action; Lazarus reading scene"
+        },
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P012",
+          "relation_type": "guilt_as_performance_vs_recognition",
+          "polarity": "contrasting",
+          "strength": 0.78,
+          "rationale": "Underground Man's guilt is unstable and weaponized; Marmeladov's guilt is theatrical but recognizes degradation. Pass 2: both evade genuine accountability, but Marmeladov's confession at least names the problem.",
+          "source_evidence": "P001: guilt 'in unstable or displaced form'; converted into aggression",
+          "target_evidence": "P012: guilt 'in unstable or displaced form'; tavern confession shows recognition without transformation"
+        },
+        {
+          "source_pseudonym": "P019",
+          "target_pseudonym": "P021",
+          "relation_type": "guilt_as_catalyst_for_ideological_reorientation",
+          "polarity": "developmental",
+          "strength": 0.75,
+          "rationale": "Stavrogin experiences guilt but cannot convert it; Shatov experiences guilt and uses it to rebuild faith and family. Pass 2: their contrast illuminates whether guilt can motivate genuine ideological transformation.",
+          "source_evidence": "P019: 'experiences guilt and judgment in unstable or displaced form'; confession material shows awareness without change",
+          "target_evidence": "P021: 'allows guilt or judgment to become morally informative'; ideological debates and reunion with Marie show integration"
+        }
+      ]
+    },
+    {
+      "question_id": "Q3_suffering_meaning",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P007",
+        "P013",
+        "P017",
+        "P028"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P007",
+          "relation_type": "suffering_as_isolation_vs_communion",
+          "polarity": "contrasting",
+          "strength": 0.89,
+          "rationale": "Underground Man is damaged and isolated by suffering; Sonya converts suffering into care and communion. Pass 2: their trajectories clarify whether suffering can become meaningful through attachment or remains purely destructive.",
+          "source_evidence": "P001: 'predominantly isolated or damaged by suffering'; suffering deepens alienation",
+          "target_evidence": "P007: 'can convert suffering into meaning, care, or endurance'; prostitution and family care become redemptive"
+        },
+        {
+          "source_pseudonym": "P002",
+          "target_pseudonym": "P013",
+          "relation_type": "suffering_as_moral_awakening",
+          "polarity": "analogous",
+          "strength": 0.81,
+          "rationale": "Both Liza and Myshkin respond to suffering with empathy and hope rather than bitterness. Pass 2: their shared capacity to extract meaning from pain suggests a personality or spiritual orientation independent of circumstance.",
+          "source_evidence": "P002: 'can convert suffering into meaning, care, or endurance'; Liza episodes show resilience",
+          "target_evidence": "P013: 'can convert suffering into meaning, care, or endurance'; his compassion is not diminished by social rejection"
+        },
+        {
+          "source_pseudonym": "P017",
+          "target_pseudonym": "P028",
+          "relation_type": "suffering_as_philosophical_rebellion_vs_acceptance",
+          "polarity": "contrasting",
+          "strength": 0.79,
+          "rationale": "Ippolit turns suffering into defiance and negation; Makar transforms suffering into acceptance and spiritual wisdom. Pass 2: their opposition reveals whether suffering leads to rage against existence or surrender to grace.",
+          "source_evidence": "P017: 'predominantly isolated or damaged by suffering'; 'Necessary Explanation' turns mortality into philosophical rebellion",
+          "target_evidence": "P028: 'can convert suffering into meaning, care, or endurance'; pilgrim stories embody acceptance and redemptive suffering"
+        }
+      ]
+    },
+    {
+      "question_id": "Q4_faith_doubt",
+      "selected_characters": [
+        "P002",
+        "P007",
+        "P013",
+        "P019",
+        "P020",
+        "P022"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P002",
+          "target_pseudonym": "P007",
+          "relation_type": "faith_as_lived_practice",
+          "polarity": "analogous",
+          "strength": 0.87,
+          "rationale": "Both Liza and Sonya embody faith not as ideology but as active compassion. Pass 2: their shared orientation suggests faith is inseparable from sacrificial action in Dostoevsky's framework.",
+          "source_evidence": "P002: 'orients strongly toward transcendence, humility, or faith'; Liza episodes show faith in action",
+          "target_evidence": "P007: 'orients strongly toward transcendence, humility, or faith'; Lazarus reading and Siberia journey"
+        },
+        {
+          "source_pseudonym": "P013",
+          "target_pseudonym": "P019",
+          "relation_type": "faith_as_vulnerability_vs_intellectual_emptiness",
+          "polarity": "contrasting",
+          "strength": 0.84,
+          "rationale": "Myshkin's faith is grounded in humility and openness; Stavrogin's metaphysical orientation produces only spiritual exhaustion. Pass 2: their contrast shows that faith requires not just intellectual acknowledgment but existential surrender.",
+          "source_evidence": "P013: 'orients strongly toward transcendence, humility, or faith'; his goodness is non-defensive",
+          "target_evidence": "P019: 'privileges negation, system, or disbelief over transcendence'; charismatic but spiritually vacant"
+        },
+        {
+          "source_pseudonym": "P020",
+          "target_pseudonym": "P022",
+          "relation_type": "faith_as_systematic_negation",
+          "polarity": "analogous",
+          "strength": 0.8,
+          "rationale": "Both Verkhovensky and Kirillov use reason to negate transcendence, but Kirillov shows flashes of moral sensitivity. Pass 2: their shared rationalism reveals how ideology can block faith, yet Kirillov's suffering maintains a crack in his system.",
+          "source_evidence": "P020: 'privileges negation, system, or disbelief over transcendence'; high rationalism, zero compassion",
+          "target_evidence": "P022: 'privileges negation, system, or disbelief over transcendence'; yet 'allows guilt or judgment to become morally informative'"
+        }
+      ]
+    },
+    {
+      "question_id": "Q5_isolation_recognition",
+      "selected_characters": [
+        "P001",
+        "P002",
+        "P005",
+        "P013",
+        "P014",
+        "P015"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P002",
+          "relation_type": "recognition_as_domination_vs_attachment",
+          "polarity": "contrasting",
+          "strength": 0.86,
+          "rationale": "Underground Man converts recognition needs into hostility and control; Liza sustains recognition through empathy. Pass 2: their dyad shows how recognition can either bind or wound depending on whether it is rooted in care.",
+          "source_evidence": "P001: 'turns recognition needs into alienation, hostility, or domination'; Liza scene shows deliberate cruelty",
+          "target_evidence": "P002: 'sustains recognition through attachment and empathy'; her capacity to forgive despite degradation"
+        },
+        {
+          "source_pseudonym": "P013",
+          "target_pseudonym": "P014",
+          "relation_type": "recognition_as_unconditional_vs_conditional",
+          "polarity": "contrasting",
+          "strength": 0.82,
+          "rationale": "Myshkin offers recognition without conditions; Nastasya oscillates between longing for unconditional love and conviction of contamination. Pass 2: their tragic interaction reveals that recognition requires both a giver and a receiver capable of receiving.",
+          "source_evidence": "P013: 'sustains recognition through attachment and empathy'; his non-possessive love",
+          "target_evidence": "P014: 'needs recognition but alternates between connection and withdrawal'; her self-punishment blocks sustained recognition"
+        },
+        {
+          "source_pseudonym": "P005",
+          "target_pseudonym": "P015",
+          "relation_type": "recognition_as_social_bridge_vs_obsession",
+          "polarity": "contrasting",
+          "strength": 0.75,
+          "rationale": "Simonov offers weak social connection; Rogozhin converts recognition into obsessive possession. Pass 2: their contrast shows recognition can be either superficial or destructively intense.",
+          "source_evidence": "P005: 'needs recognition but alternates between connection and withdrawal'; weak social bridge",
+          "target_evidence": "P015: 'needs recognition but alternates between connection and withdrawal'; his jealous violence shows recognition as possession"
+        }
+      ]
+    },
+    {
+      "question_id": "Q6_love_sacrifice",
+      "selected_characters": [
+        "P002",
+        "P007",
+        "P010",
+        "P013",
+        "P028",
+        "P031"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P002",
+          "target_pseudonym": "P007",
+          "relation_type": "love_as_self_giving",
+          "polarity": "analogous",
+          "strength": 0.91,
+          "rationale": "Both Liza and Sonya embody love as radical care and sacrifice. Pass 2: their shared model suggests love in Dostoevsky's vision is inseparable from self-effacement and unconditional commitment.",
+          "source_evidence": "P002: 'treats love primarily as care and self-giving'; Liza's willingness to follow the narrator",
+          "target_evidence": "P007: 'treats love primarily as care and self-giving'; her perfect score (1.0) on sacrificial disposition"
+        },
+        {
+          "source_pseudonym": "P010",
+          "target_pseudonym": "P013",
+          "relation_type": "love_as_agency_and_sacrifice",
+          "polarity": "analogous",
+          "strength": 0.86,
+          "rationale": "Both Dunya and Myshkin combine agency with sacrificial orientation. Pass 2: their parallel suggests love need not negate autonomy; genuine sacrifice preserves dignity.",
+          "source_evidence": "P010: 'treats love primarily as care and self-giving'; her resistance to Svidrigailov shows love paired with agency",
+          "target_evidence": "P013: 'treats love primarily as care and self-giving'; his love does not diminish his moral clarity"
+        },
+        {
+          "source_pseudonym": "P028",
+          "target_pseudonym": "P031",
+          "relation_type": "love_as_redemptive_endurance",
+          "polarity": "analogous",
+          "strength": 0.88,
+          "rationale": "Both Makar and Sofya Andreevna sustain love through suffering and absorption of cost. Pass 2: their model suggests love is not romantic intensity but quiet, persistent care.",
+          "source_evidence": "P028: 'treats love primarily as care and self-giving'; pilgrim stories embody this",
+          "target_evidence": "P031: 'treats love primarily as care and self-giving'; her absorption of Versilov's instability"
+        }
+      ]
+    },
+    {
+      "question_id": "Q7_reason_uncertainty",
+      "selected_characters": [
+        "P001",
+        "P006",
+        "P008",
+        "P013",
+        "P022",
+        "P023"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P006",
+          "relation_type": "reason_as_self_justification",
+          "polarity": "analogous",
+          "strength": 0.79,
+          "rationale": "Both Underground Man and Raskolnikov use reason to rationalize destructive acts. Pass 2: their shared pattern reveals how reason becomes ideology when divorced from moral humility.",
+          "source_evidence": "P001: 'oscillates between reflection and rationalization'; Part I theorizing justifies alienation",
+          "target_evidence": "P006: 'oscillates between reflection and rationalization'; his theory justifies murder"
+        },
+        {
+          "source_pseudonym": "P008",
+          "target_pseudonym": "P013",
+          "relation_type": "reason_as_instrument_of_compassion",
+          "polarity": "analogous",
+          "strength": 0.82,
+          "rationale": "Both Porfiry and Myshkin use reflection without absolutizing reason. Pass 2: their shared capacity suggests reason can serve empathy rather than dominate it.",
+          "source_evidence": "P008: 'uses reflection without making reason absolute'; his psychological insight serves confession",
+          "target_evidence": "P013: 'uses reflection without making reason absolute'; his clarity is inseparable from compassion"
+        },
+        {
+          "source_pseudonym": "P022",
+          "target_pseudonym": "P023",
+          "relation_type": "reason_as_systematic_negation_vs_reflection",
+          "polarity": "contrasting",
+          "strength": 0.76,
+          "rationale": "Kirillov turns reason into absolute system; Stepan Trofimovich uses reflection with humility. Pass 2: their contrast shows reason can either close off or open toward truth.",
+          "source_evidence": "P022: 'uses reflection without making reason absolute' yet his 'Necessary Explanation' is systematic negation",
+          "target_evidence": "P023: 'uses reflection without making reason absolute'; his final journey shows reason serving wisdom"
+        }
+      ]
+    },
+    {
+      "question_id": "Q8_agency_constraint",
+      "selected_characters": [
+        "P001",
+        "P008",
+        "P009",
+        "P010",
+        "P013",
+        "P020"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P008",
+          "relation_type": "agency_under_constraint_as_moral_or_evasive",
+          "polarity": "contrasting",
+          "strength": 0.8,
+          "rationale": "Underground Man is constrained by alienation and uses constraint to justify passivity; Porfiry acts effectively under institutional constraint. Pass 2: their contrast shows constraint can either paralyze or clarify moral agency.",
+          "source_evidence": "P001: 'is constrained by dependency, alienation, or coercive structures'; he weaponizes constraint",
+          "target_evidence": "P008: 'acts effectively under constraint without surrendering moral agency'; his investigation is morally purposeful"
+        },
+        {
+          "source_pseudonym": "P009",
+          "target_pseudonym": "P010",
+          "relation_type": "agency_as_practical_loyalty",
+          "polarity": "analogous",
+          "strength": 0.84,
+          "rationale": "Both Razumikhin and Dunya exercise agency through practical care and moral clarity. Pass 2: their parallel suggests agency is not freedom from constraint but purposeful action within it.",
+          "source_evidence": "P009: 'acts effectively under constraint without surrendering moral agency'; his work and friendship",
+          "target_evidence": "P010: 'acts effectively under constraint without surrendering moral agency'; her resistance to Svidrigailov"
+        },
+        {
+          "source_pseudonym": "P013",
+          "target_pseudonym": "P020",
+          "relation_type": "agency_as_moral_vs_instrumental",
+          "polarity": "contrasting",
+          "strength": 0.83,
+          "rationale": "Myshkin acts with moral clarity despite powerlessness; Verkhovensky exercises agency instrumentally without moral restraint. Pass 2: their contrast reveals agency is defined not by effectiveness but by moral orientation.",
+          "source_evidence": "P013: 'acts effectively under constraint without surrendering moral agency'; his humility is a form of agency",
+          "target_evidence": "P020: 'acts effectively under constraint without surrendering moral agency'; his manipulation shows agency without morality"
+        }
+      ]
+    },
+    {
+      "question_id": "Q9_transformation",
+      "selected_characters": [
+        "P001",
+        "P006",
+        "P007",
+        "P013",
+        "P019",
+        "P020"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P001",
+          "target_pseudonym": "P006",
+          "relation_type": "pride_as_barrier_to_transformation",
+          "polarity": "analogous",
+          "strength": 0.85,
+          "rationale": "Both Underground Man and Raskolnikov block transformation through pride and self-deception. Pass 2: their parallel suggests pride is the structural obstacle to moral rebirth in the corpus.",
+          "source_evidence": "P001: 'blocks transformation through pride, self-deception, or despair'; his humility score is 0.0",
+          "target_evidence": "P006: 'blocks transformation through pride, self-deception, or despair'; his humility is 1.0 but he cannot integrate it"
+        },
+        {
+          "source_pseudonym": "P007",
+          "target_pseudonym": "P013",
+          "relation_type": "transformation_through_unconditional_acceptance",
+          "polarity": "analogous",
+          "strength": 0.88,
+          "rationale": "Both Sonya and Myshkin embody transformation not as achievement but as grace received. Pass 2: their shared model suggests transformation requires surrender of the will-to-transform.",
+          "source_evidence": "P007: 'contains strong resources for moral transformation'; her redemption is passive, received",
+          "target_evidence": "P013: 'contains strong resources for moral transformation'; his goodness is given, not willed"
+        },
+        {
+          "source_pseudonym": "P019",
+          "target_pseudonym": "P020",
+          "relation_type": "transformation_as_impossible_under_systematic_negation",
+          "polarity": "analogous",
+          "strength": 0.87,
+          "rationale": "Both Stavrogin and Verkhovensky block transformation through absolute systems (spiritual emptiness, revolutionary ideology). Pass 2: their parallel reveals that ideological closure prevents the vulnerability necessary for change.",
+          "source_evidence": "P019: 'blocks transformation through pride, self-deception, or despair'; his system is complete",
+          "target_evidence": "P020: 'blocks transformation through pride, self-deception, or despair'; his rationalism admits no transcendence"
+        }
+      ]
+    },
+    {
+      "question_id": "Q10_redemption",
+      "selected_characters": [
+        "P002",
+        "P007",
+        "P013",
+        "P019",
+        "P020",
+        "P028"
+      ],
+      "semantic_edges": [
+        {
+          "source_pseudonym": "P002",
+          "target_pseudonym": "P007",
+          "relation_type": "redemption_through_sacrificial_love",
+          "polarity": "analogous",
+          "strength": 0.92,
+          "rationale": "Both Liza and Sonya imagine redemption as compassion and renewed relation. Pass 2: their perfect alignment suggests sacrificial love is Dostoevsky's primary redemptive model.",
+          "source_evidence": "P002: 'imagines redemption through compassion, sacrifice, and renewed relation'; score 0.831",
+          "target_evidence": "P007: 'imagines redemption through compassion, sacrifice, and renewed relation'; score 1.0"
+        },
+        {
+          "source_pseudonym": "P013",
+          "target_pseudonym": "P028",
+          "relation_type": "redemption_as_humility_and_faith",
+          "polarity": "analogous",
+          "strength": 0.89,
+          "rationale": "Both Myshkin and Makar embody redemption as acceptance and spiritual wisdom. Pass 2: their shared model suggests redemption requires humility (both score 4.0) and faith.",
+          "source_evidence": "P013: 'imagines redemption through compassion, sacrifice, and renewed relation'; score 1.0",
+          "target_evidence": "P028: 'imagines redemption through compassion, sacrifice, and renewed relation'; score 1.0"
+        },
+        {
+          "source_pseudonym": "P019",
+          "target_pseudonym": "P020",
+          "relation_type": "redemption_as_foreclosed_by_spiritual_emptiness",
+          "polarity": "analogous",
+          "strength": 0.88,
+          "rationale": "Both Stavrogin and Verkhovensky offer no durable path toward redemption. Pass 2: their parallel shows that redemption is impossible without some capacity for self-transcendence.",
+          "source_evidence": "P019: 'offers little durable path toward redemption'; score -0.912",
+          "target_evidence": "P020: 'offers little durable path toward redemption'; score -0.919"
+        }
+      ]
+    }
+  ]
+}
